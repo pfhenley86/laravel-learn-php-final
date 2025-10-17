@@ -1,0 +1,18 @@
+{
+    "name": "fordp/laravel-learn-php-final",
+    "description": "our first php application",
+    "require": {
+        "guzzlehttp/guzzle": "^7.10"
+    },
+    "autoload": {
+        "psr-4": {
+            "Fordp\\LaravelLearnPhpFinal\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Ford Henley",
+            "email": "info@fordswebhelp.com"
+        }
+    ]
+}
